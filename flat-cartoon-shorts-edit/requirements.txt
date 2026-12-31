@@ -1,0 +1,7 @@
+# Python 3.9+. ffmpeg with libass must be on PATH (or set FFMPEG=/path/to/ffmpeg).
+numpy
+opencv-python-headless
+pillow
+soundfile        # qa_measure.py --stems only
+faster-whisper   # transcribe_words.py only
+# optional, to produce stems for QA: demucs (pip install demucs; demucs --two-stems=vocals mix.wav)
