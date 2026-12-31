@@ -1,0 +1,26 @@
+{
+  "source": "20 reference shorts, 720x1280 @30fps; see verification-report.md",
+  "formats": {"single": 9, "split": 11},
+  "duration_s": {"min": 30.0, "max": 42.8},
+  "pacing": {
+    "single": {"cuts_per_min_mean": 35.3, "cuts_per_min_range": [28.0, 52.0], "shot_s": {"mean": 1.64, "median": 1.43, "p10": 0.80, "p90": 2.75, "min": 0.43, "max": 4.57}, "first_shot_median_s": 2.10, "same_set_cut_share": 0.38},
+    "split":  {"cuts_per_min_mean": 18.4, "cuts_per_min_range": [9.4, 30.9], "shot_s": {"mean": 2.97, "median": 2.53, "p10": 0.81, "p90": 5.33, "min": 0.13, "max": 17.27}, "first_shot_median_s": 3.20, "panels_cut_together_median": 0.97}
+  },
+  "sync": {"cut_minus_word_onset_median_s": 0.020, "cuts_within_100ms_of_onset": 0.83, "random_baseline_100ms": 0.59, "cuts_leading_word": 0.58, "mid_word_cuts": 0.25, "music_phase_locking_R": [0.19, 0.23]},
+  "camera": {
+    "single": {"push_in": 0.69, "slow_push_rate_pct_per_s": {"median": 5.0, "iqr": [3.5, 7.0]}, "big_zoom_in_share": 0.14, "big_zoom_pct": {"median": 49, "range": [27, 196]}, "snap_10_90_s": [0.27, 0.53], "pull_out": 0.11, "pull_out_pct_median": -35, "hold": 0.21},
+    "split": {"push_in": 0.62, "slow_push_rate_pct_per_s_median": 3.2, "pull_out": 0.14, "hold": 0.24, "big_zoom_shots": 12, "shots": 125},
+    "shake": {"events": 27, "median_s": 0.17, "per_frame_offset_pct_width": 1.8}
+  },
+  "captions": {
+    "variant_A": {"videos": 19, "center_y_pct": 74.8, "center_x_pct": 49.4, "ascender_height_pct_H": 2.5, "pop_in": "90->100% over 3 frames", "case": "lower", "words_per_caption": "1-2"},
+    "variant_B": {"videos": 1, "center_y_pct": 73.9, "cap_height_pct_H": 2.3, "highlight": "#F4C925 cumulative karaoke", "case": "upper", "words_per_caption": "3-4"},
+    "split_chips": {"center_y_pct": 20.3, "height_pct_H": 4.8, "fills": ["#163425", "#295FB2", "#213550", "#942624"]}
+  },
+  "look": {"mean_saturation_pct": 39, "mean_value_pct": 67, "luma_sd": 48.5, "grain_noise_sd": 0.29,
+           "palette": ["#2E2222", "#EBE6E0", "#DBC2A3", "#998C94", "#AB7949", "#645788", "#364457", "#97B5DB", "#E3A25B", "#744B38", "#D64C4E", "#3383C5"]},
+  "audio": {"integrated_lufs": -14.1, "lra_lu": 2.0, "true_peak_dbtp_range": [-2.1, 0.6], "voice_minus_bed_db": {"median": 6.2, "range": [1.8, 19.3]},
+            "speech_words_per_s": {"mean": 3.78, "range": [3.35, 4.23]}, "speech_start_s": 0.0, "tail_after_last_word_s_median": 0.33,
+            "sfx_per_min": 10.2, "cuts_with_sfx": 0.15, "sfx_centroid_hz_median": 2569, "sfx_decay_ms_median": 130, "sfx_over_bed_db_median": 7.6,
+            "shared_music_loop_period_s": 4.94, "videos_sharing_loop": 10}
+}

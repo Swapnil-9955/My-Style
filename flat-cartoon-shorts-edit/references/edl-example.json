@@ -1,0 +1,28 @@
+{
+  "format": "single",
+  "vo": "vo.wav",
+  "music": "bed.mp3",
+  "music_db": -8,
+  "captions": "caps.ass",
+  "shots": [
+    {"src": "scenes/01_car_inside.png",  "dur": 1.50, "preset": "push", "args": ["--focus", "0.5,0.45"]},
+    {"src": "scenes/02_car_road.png",    "dur": 1.17, "preset": "hold"},
+    {"src": "scenes/03_seat_closeup.png","dur": 2.43, "preset": "push", "args": ["--rate", "0.03"]},
+    {"src": "scenes/04_blast.png",       "dur": 1.07, "preset": "hold", "args": ["--shake", "6", "--shake-at", "0.07"]},
+    {"src": "scenes/05_pedal.png",       "dur": 1.60, "preset": "snap", "args": ["--zoom", "1.5", "--focus", "0.45,0.7", "--move-at", "0.5", "--move", "0.7"]},
+    {"src": "scenes/06_skyline_wide.png","dur": 2.00, "preset": "pull", "args": ["--zoom", "0.65", "--move-at", "0.3", "--move", "0.7"]},
+    {"src": "scenes/07_window.png",      "dur": 0.90, "preset": "pan",  "args": ["--start-zoom", "1.3", "--from", "0.3,0.5", "--to", "0.7,0.35", "--move", "0.8"]}
+  ],
+  "sfx": [
+    {"file": "sfx/boom.wav",  "at": 6.17, "db": 0},
+    {"file": "sfx/thud.wav",  "at": 9.60, "db": -3}
+  ],
+  "_split_example": {
+    "format": "split",
+    "overlay": "overlay.png",
+    "shots": [
+      {"left": "scenes/a_01.png", "right": "scenes/b_01.png", "dur": 3.20, "preset": "push", "args": ["--rate", "0.03"]},
+      {"left": "scenes/a_02.png", "right": "scenes/b_02.png", "dur": 2.50, "preset": "hold"}
+    ]
+  }
+}
